@@ -1,0 +1,22 @@
+<header [class.scrolled]="scrolled">
+
+  <div class="nav-container">
+    
+    <div class="logo" (click)="scroll('home')">
+      Rajarshi<span>.</span>
+    </div>
+
+    <nav>
+      <a (click)="scroll('home')" [class.active]="active==='home'">Home</a>
+      <a (click)="scroll('about')" [class.active]="active==='about'">About</a>
+      <a (click)="scroll('skills')" [class.active]="active==='skills'">Skills</a>
+      <a (click)="scroll('projects')" [class.active]="active==='projects'">Projects</a>
+      <a (click)="scroll('contact')" [class.active]="active==='contact'">Contact</a>
+    </nav>
+
+    <button class="resume-btn" (click)="scroll('contact')">
+      Hire Me
+    </button>
+
+  </div>
+</header>

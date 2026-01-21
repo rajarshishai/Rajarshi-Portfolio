@@ -1,0 +1,82 @@
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  transition: all 0.3s ease;
+  padding: 15px 0;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+header.scrolled {
+  background: rgba(2,6,23,0.9);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.nav-container {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  color: #f7f7f8;
+}
+
+.logo span {
+  color: #4f46e5;
+}
+
+nav a {
+  margin: 0 15px;
+  cursor: pointer;
+  position: relative;
+  font-weight: 500;
+  color: #e5e7eb;
+  font-size: 1.3rem;
+}
+
+nav a::after {
+  content: '';
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background: #4f46e5;
+  left: 0;
+  bottom: -5px;
+  transition: 0.3s;
+}
+
+nav a.active::after,
+nav a:hover::after {
+  width: 100%;
+}
+
+.resume-btn {
+  background: #4f46e5;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 20px;
+  color: white;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.resume-btn:hover {
+  background: #4338ca;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  nav {
+    display: none;
+  }
+}

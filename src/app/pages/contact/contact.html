@@ -1,0 +1,52 @@
+<section class="contact" @fadeIn>
+
+  <h2>Contact Me</h2>
+  <p class="subtitle">Let’s work together</p>
+
+  <div class="contact-grid">
+
+    <!-- LEFT -->
+    <div class="info glass">
+      <h3>Get in Touch</h3>
+      <p>Feel free to contact me for projects, collaborations, or opportunities.</p>
+
+      <ul>
+        <li><b>Email:</b> rajarshishai07@gmail.com</li>
+        <li><b>Phone:</b> +91 9907016357</li>
+        <li><b>Location:</b> India</li>
+      </ul>
+    </div>
+
+    <!-- RIGHT -->
+    <form class="form glass" #contactForm="ngForm" (ngSubmit)="sendMessage()">
+
+      <input
+        type="text"
+        name="name"
+        placeholder="Your Name"
+        [(ngModel)]="contact.name"
+        required
+      />
+
+      <input
+        type="email"
+        name="email"
+        placeholder="Your Email"
+        [(ngModel)]="contact.email"
+        required
+      />
+
+      <textarea
+        name="message"
+        placeholder="Your Message"
+        rows="5"
+        [(ngModel)]="contact.message"
+        required
+      ></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+
+  </div>
+
+</section>
